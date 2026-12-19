@@ -1,0 +1,15 @@
+# Workstation files
+.idea/
+.specstory/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Python environments, package metadata and research notes
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/backend/notes/
